@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وزیراعلیٰ پنجاب سولر پینل سکیم 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --emerald: #01411c;
+    --emerald-dark: #012d13;
+    --emerald-light: #025c27;
+    --gold: #d4af37;
+    --gold-light: #f0d060;
+    --gold-dark: #a8892a;
+    --teal: #00b4a6;
+    --white: #ffffff;
+    --cream: #fdf8e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: var(--emerald-dark);
+    font-family: 'Noto Nastaliq Urdu', serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    direction: rtl;
+  }
+
+  /* PAGE 1 */
+  #page1 {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative;
+    background:
+      radial-gradient(ellipse at top, #025c27 0%, #01411c 40%, #012d13 100%);
+  }
+
+  /* Watermark */
+  #page1::before {
+    content: '';
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 500px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='90' fill='none' stroke='%23d4af37' stroke-width='3' opacity='0.08'/%3E%3Ccircle cx='100' cy='100' r='75' fill='none' stroke='%23d4af37' stroke-width='1.5' opacity='0.06'/%3E%3Ctext x='100' y='85' text-anchor='middle' fill='%23d4af37' opacity='0.07' font-size='11' font-family='serif'%3Eحکومتِ پنجاب%3C/text%3E%3Ctext x='100' y='105' text-anchor='middle' fill='%23d4af37' opacity='0.07' font-size='9' font-family='serif'%3EGOVERNMENT OF PUNJAB%3C/text%3E%3Cpolygon points='100,30 108,60 140,60 115,78 124,108 100,90 76,108 85,78 60,60 92,60' fill='%23d4af37' opacity='0.06'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Gold Border Frame */
+  .page-frame {
+    position: fixed;
+    inset: 8px;
+    border: 3px solid var(--gold);
+    box-shadow:
+      inset 0 0 30px rgba(212,175,55,0.08),
+      0 0 40px rgba(212,175,55,0.12);
+    pointer-events: none;
+    z-index: 100;
+    border-radius: 4px;
+  }
+  .page-frame::before {
+    content: '';
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 2px;
+  }
+
+  /* Corner decorations */
+  .corner {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    z-index: 101;
+    pointer-events: none;
+  }
+  .corner-tl { top: 6px; right: 6px; border-top: 3px solid var(--gold); border-right: 3px solid var(--gold); }
+  .corner-tr { top: 6px; left: 6px; border-top: 3px solid var(--gold); border-left: 3px solid var(--gold); }
+  .corner-bl { bottom: 6px; right: 6px; border-bottom: 3px solid var(--gold); border-right: 3px solid var(--gold); }
+  .corner-br { bottom: 6px; left: 6px; border-bottom: 3px solid var(--gold); border-left: 3px solid var(--gold); }
+
+  /* Content wrapper */
+  .content-wrapper {
+    position: relative;
+    z-index: 1;
+    padding: 30px 20px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  /* Top govt bar */
+  .govt-topbar {
+    text-align: center;
+    padding: 10px 0 18px;
+    border-bottom: 1px solid rgba(212,175,55,0.25);
+    margin-bottom: 20px;
+    animation: fadeDown 0.8s ease both;
+  }
+  .govt-topbar .top-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+  .emblem {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, rgba(212,175,55,0.15), transparent 70%);
+    border: 2px solid rgba(212,175,55,0.5);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+  }
+  .govt-topbar .urdu-name {
+    font-size: 11px;
+    color: rgba(212,175,55,0.7);
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+    direction: ltr;
+  }
+
+  /* Main Header */
+  .main-header {
+    text-align: center;
+    margin-bottom: 22px;
+    animation: fadeDown 0.9s ease 0.1s both;
+  }
+  .scheme-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, rgba(212,175,55,0.15), rgba(212,175,55,0.05));
+    border: 1px solid rgba(212,175,55,0.4);
+    border-radius: 30px;
+    padding: 5px 22px;
+    font-size: 11px;
+    color: var(--gold-light);
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+    direction: ltr;
+  }
+  .cm-name {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: clamp(17px, 4vw, 26px);
+    font-weight: 700;
+    color: var(--gold);
+    text-shadow:
+      0 0 20px rgba(212,175,55,0.4),
+      0 2px 8px rgba(0,0,0,0.6);
+    line-height: 1.6;
+    margin-bottom: 6px;
+  }
+  .scheme-title {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: clamp(22px, 5.5vw, 40px);
+    font-weight: 700;
+    color: var(--gold-light);
+    text-shadow:
+      0 0 30px rgba(212,175,55,0.5),
+      0 3px 12px rgba(0,0,0,0.7);
+    line-height: 1.5;
+    background: linear-gradient(180deg, #f0d060, #d4af37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Divider */
+  .gold-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px auto;
+    max-width: 500px;
+    animation: fadeIn 1s ease 0.2s both;
+  }
+  .gold-divider::before,
+  .gold-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to left, transparent, var(--gold), transparent);
+  }
+  .gold-divider-icon {
+    color: var(--gold);
+    font-size: 16px;
+  }
+
+  /* Tagline box */
+  .tagline-box {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(0,180,166,0.1), rgba(0,180,166,0.04));
+    border: 1px solid rgba(0,180,166,0.35);
+    border-radius: 12px;
+    padding: 18px 28px;
+    margin-bottom: 28px;
+    box-shadow:
+      0 8px 32px rgba(0,0,0,0.3),
+      inset 0 1px 0 rgba(0,180,166,0.2);
+    animation: fadeUp 0.9s ease 0.3s both;
+  }
+  .tagline-text {
+    font-size: clamp(15px, 3.5vw, 22px);
+    color: #40e0d0;
+    font-weight: 600;
+    line-height: 1.8;
+    text-shadow: 0 0 20px rgba(0,180,166,0.4), 0 2px 6px rgba(0,0,0,0.5);
+  }
+  .tagline-sub {
+    font-size: clamp(12px, 2.5vw, 15px);
+    color: rgba(255,255,255,0.6);
+    margin-top: 8px;
+    line-height: 1.7;
+  }
+
+  /* Info cards */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+    animation: fadeUp 0.9s ease 0.4s both;
+  }
+  .info-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(212,175,55,0.2);
+    border-radius: 10px;
+    padding: 16px 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  .info-card:hover {
+    background: rgba(212,175,55,0.08);
+    border-color: rgba(212,175,55,0.5);
+    transform: translateY(-2px);
+  }
+  .info-card .icon { font-size: 26px; margin-bottom: 8px; }
+  .info-card .label {
+    font-size: clamp(11px, 2.2vw, 13px);
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 4px;
+    font-family: 'Playfair Display', serif;
+    direction: ltr;
+  }
+  .info-card .value {
+    font-size: clamp(13px, 2.8vw, 16px);
+    color: var(--gold-light);
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  /* Share instruction */
+  .share-instruction {
+    background: linear-gradient(135deg, rgba(212,175,55,0.08), rgba(212,175,55,0.03));
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 26px;
+    text-align: center;
+    animation: fadeUp 0.9s ease 0.5s both;
+    position: relative;
+    overflow: hidden;
+  }
+  .share-instruction::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+  .instruction-title {
+    font-size: clamp(15px, 3.5vw, 20px);
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-shadow: 0 0 15px rgba(212,175,55,0.3);
+  }
+  .instruction-text {
+    font-size: clamp(13px, 2.8vw, 16px);
+    color: rgba(255,255,255,0.8);
+    line-height: 2;
+    margin-bottom: 16px;
+  }
+  .instruction-text strong {
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+
+  /* Share buttons */
+  .share-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+  .share-counter-row {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .share-dot {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid rgba(212,175,55,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    transition: all 0.4s ease;
+    font-family: 'Playfair Display', serif;
+  }
+  .share-dot.done {
+    background: rgba(0,180,166,0.2);
+    border-color: var(--teal);
+    color: var(--teal);
+  }
+
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 14px 32px;
+    font-size: clamp(14px, 3vw, 18px);
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow:
+      0 6px 24px rgba(37,211,102,0.3),
+      0 2px 8px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .whatsapp-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .whatsapp-btn:hover::before { opacity: 1; }
+  .whatsapp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 32px rgba(37,211,102,0.4), 0 4px 12px rgba(0,0,0,0.3);
+  }
+  .whatsapp-btn:active { transform: scale(0.97); }
+  .wa-icon { font-size: 22px; }
+
+  .share-count-text {
+    font-size: clamp(12px, 2.5vw, 14px);
+    color: rgba(255,255,255,0.5);
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+  }
+  .share-count-text span {
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  /* Register button */
+  .register-section {
+    text-align: center;
+    margin-bottom: 28px;
+    animation: fadeUp 0.9s ease 0.6s both;
+  }
+  .register-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #ffffff, #e8e8e8);
+    color: var(--emerald-dark);
+    border: none;
+    border-radius: 50px;
+    padding: 16px 48px;
+    font-size: clamp(16px, 3.5vw, 22px);
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow:
+      0 8px 32px rgba(0,0,0,0.4),
+      0 2px 8px rgba(212,175,55,0.2),
+      inset 0 1px 0 rgba(255,255,255,0.9);
+    transition: all 0.3s ease;
+    opacity: 0.4;
+    pointer-events: none;
+    position: relative;
+  }
+  .register-btn.active {
+    opacity: 1;
+    pointer-events: all;
+    animation: pulse-btn 2s infinite;
+    box-shadow:
+      0 8px 32px rgba(212,175,55,0.4),
+      0 2px 8px rgba(0,0,0,0.3),
+      inset 0 1px 0 rgba(255,255,255,0.9);
+  }
+  .register-btn-lock {
+    font-size: clamp(12px, 2.5vw, 14px);
+    color: rgba(255,255,255,0.45);
+    margin-top: 10px;
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+  }
+  .register-btn-lock span { color: var(--gold); }
+
+  /* Footer */
+  .page-footer {
+    text-align: center;
+    padding: 20px 0 30px;
+    border-top: 1px solid rgba(212,175,55,0.15);
+    animation: fadeIn 1s ease 0.7s both;
+  }
+  .footer-logos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 12px;
+    font-size: 10px;
+    color: rgba(212,175,55,0.5);
+    font-family: 'Playfair Display', serif;
+    direction: ltr;
+  }
+  .footer-text {
+    font-size: clamp(11px, 2.2vw, 13px);
+    color: rgba(255,255,255,0.3);
+    line-height: 1.8;
+  }
+  .footer-text strong { color: rgba(212,175,55,0.5); }
+
+  /* ===================== PAGE 2 ===================== */
+  #page2 {
+    display: none;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top, #025c27 0%, #01411c 40%, #012d13 100%);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    position: relative;
+  }
+  #page2.active {
+    display: flex;
+  }
+  #page2::before {
+    content: '';
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px; height: 500px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='90' fill='none' stroke='%23d4af37' stroke-width='3' opacity='0.08'/%3E%3Cpolygon points='100,30 108,60 140,60 115,78 124,108 100,90 76,108 85,78 60,60 92,60' fill='%23d4af37' opacity='0.06'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .p2-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+  }
+
+  .p2-header {
+    margin-bottom: 36px;
+    animation: fadeDown 0.8s ease both;
+  }
+  .p2-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(212,175,55,0.1);
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 30px;
+    padding: 6px 20px;
+    font-size: 11px;
+    color: var(--gold);
+    margin-bottom: 16px;
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+  }
+  .p2-title {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: clamp(18px, 4vw, 30px);
+    font-weight: 700;
+    color: var(--gold);
+    text-shadow: 0 0 25px rgba(212,175,55,0.4);
+    line-height: 1.6;
+  }
+  .p2-subtitle {
+    font-size: clamp(12px, 2.5vw, 15px);
+    color: rgba(255,255,255,0.5);
+    margin-top: 8px;
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+  }
+
+  /* Verification box */
+  .verification-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(212,175,55,0.25);
+    border-radius: 16px;
+    padding: 32px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 16px 64px rgba(0,0,0,0.4);
+    animation: fadeUp 0.9s ease 0.2s both;
+    position: relative;
+    overflow: hidden;
+  }
+  .verification-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+
+  .verify-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .status-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--teal);
+    animation: blink 1s infinite;
+  }
+  .status-text {
+    font-size: clamp(12px, 2.5vw, 14px);
+    color: var(--teal);
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+  }
+
+  /* Timer */
+  .timer-display {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 12vw, 80px);
+    font-weight: 800;
+    color: var(--gold);
+    text-shadow:
+      0 0 40px rgba(212,175,55,0.6),
+      0 0 80px rgba(212,175,55,0.2);
+    letter-spacing: 8px;
+    margin: 16px 0;
+    direction: ltr;
+  }
+  .timer-label {
+    font-size: clamp(11px, 2.2vw, 13px);
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 2px;
+    font-family: 'Playfair Display', serif;
+    direction: ltr;
+    text-transform: uppercase;
+  }
+
+  /* Progress bar */
+  .progress-container {
+    margin: 24px 0;
+  }
+  .progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+  }
+  .progress-bar {
+    width: 100%;
+    height: 10px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 10px;
+    border: 1px solid rgba(212,175,55,0.15);
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, #025c27, var(--gold));
+    border-radius: 10px;
+    transition: width 0.5s ease;
+    box-shadow: 0 0 12px rgba(212,175,55,0.4);
+  }
+
+  /* Process steps */
+  .process-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: right;
+    margin-top: 20px;
+  }
+  .process-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.02);
+    transition: all 0.4s ease;
+  }
+  .process-step.active {
+    background: rgba(0,180,166,0.08);
+  }
+  .process-step.done {
+    background: rgba(0,180,166,0.05);
+  }
+  .step-icon {
+    font-size: 14px;
+    flex-shrink: 0;
+    color: rgba(255,255,255,0.3);
+    transition: all 0.4s;
+  }
+  .process-step.active .step-icon { color: var(--teal); }
+  .process-step.done .step-icon { color: #25d366; }
+  .step-text {
+    font-size: clamp(12px, 2.5vw, 14px);
+    color: rgba(255,255,255,0.4);
+    transition: all 0.4s;
+    flex: 1;
+  }
+  .process-step.active .step-text { color: rgba(255,255,255,0.8); }
+  .process-step.done .step-text { color: rgba(255,255,255,0.5); }
+
+  /* Error box */
+  .error-box {
+    display: none;
+    background: linear-gradient(135deg, rgba(180,0,0,0.9), rgba(120,0,0,0.95));
+    border: 2px solid #ff4444;
+    border-radius: 16px;
+    padding: 30px 28px;
+    box-shadow:
+      0 0 40px rgba(255,0,0,0.3),
+      0 16px 64px rgba(0,0,0,0.5);
+    animation: errorShake 0.5s ease;
+    text-align: center;
+  }
+  .error-box.show { display: block; }
+
+  .error-icon { font-size: 48px; margin-bottom: 16px; }
+  .error-title {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: clamp(18px, 4vw, 28px);
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(255,0,0,0.5);
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+  .error-code {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    color: rgba(255,100,100,0.7);
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    direction: ltr;
+  }
+  .error-desc {
+    font-size: clamp(12px, 2.5vw, 15px);
+    color: rgba(255,255,255,0.65);
+    line-height: 1.9;
+    margin-bottom: 22px;
+  }
+  .retry-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: 1px solid rgba(255,180,0,0.5);
+    color: var(--gold-light);
+    padding: 10px 28px;
+    border-radius: 30px;
+    font-size: clamp(13px, 2.8vw, 16px);
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: all 0.3s ease;
+  }
+  .retry-btn:hover {
+    background: rgba(212,175,55,0.1);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* Animations */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+  @keyframes pulse-btn {
+    0%, 100% { box-shadow: 0 8px 32px rgba(212,175,55,0.3), 0 2px 8px rgba(0,0,0,0.3); }
+    50% { box-shadow: 0 8px 40px rgba(212,175,55,0.6), 0 2px 8px rgba(0,0,0,0.3); }
+  }
+  @keyframes errorShake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(8px); }
+    60% { transform: translateX(-6px); }
+    80% { transform: translateX(6px); }
+  }
+
+  @media (max-width: 600px) {
+    .info-grid { grid-template-columns: 1fr 1fr; }
+    .content-wrapper { padding: 24px 16px 36px; }
+  }
+  @media (max-width: 400px) {
+    .info-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Border decorations -->
+<div class="page-frame"></div>
+<div class="corner corner-tl"></div>
+<div class="corner corner-tr"></div>
+<div class="corner corner-bl"></div>
+<div class="corner corner-br"></div>
+
+<!-- ===================== PAGE 1 ===================== -->
+<div id="page1">
+  <div class="content-wrapper">
+
+    <!-- Top bar -->
+    <div class="govt-topbar">
+      <div class="top-logos">
+        <div class="emblem">🌙</div>
+        <div>
+          <div style="font-family:'Noto Nastaliq Urdu',serif; font-size:clamp(14px,3vw,18px); color:rgba(212,175,55,0.9); font-weight:700; text-shadow: 0 0 15px rgba(212,175,55,0.3);">حکومتِ پنجاب</div>
+          <div class="urdu-name">GOVERNMENT OF PUNJAB — PAKISTAN</div>
+        </div>
+        <div class="emblem">⭐</div>
+      </div>
+      <div style="font-size:clamp(10px,2vw,12px); color:rgba(255,255,255,0.3); font-family:'Playfair Display',serif; direction:ltr; letter-spacing:1px;">Official Portal — پاکستان</div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="main-header">
+      <div class="scheme-badge">OFFICIAL GOVERNMENT INITIATIVE 2026</div>
+      <div class="cm-name">وزیراعلیٰ پنجاب محترمہ مریم نواز شریف</div>
+      <div class="scheme-title">سولر پینل سکیم 2026</div>
+    </div>
+
+    <div class="gold-divider">
+      <span class="gold-divider-icon">☀</span>
+    </div>
+
+    <!-- Tagline -->
+    <div class="tagline-box">
+      <div class="tagline-text">بجلی کے بڑھتے ہوئے بلوں سے عوام کو راحت دینے کی عظیم پہل</div>
+      <div class="tagline-sub">حکومتِ پنجاب کی جانب سے گھریلو صارفین کے لیے مفت سولر پینل — ابھی رجسٹریشن کریں</div>
+    </div>
+
+    <!-- Info Cards -->
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="icon">🏠</div>
+        <div class="label">Beneficiaries</div>
+        <div class="value">گھریلو صارفین</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">⚡</div>
+        <div class="label">Capacity</div>
+        <div class="value">3 کلو واٹ تک</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">📅</div>
+        <div class="label">Year</div>
+        <div class="value">2026</div>
+      </div>
+    </div>
+
+    <!-- Share Instruction -->
+    <div class="share-instruction">
+      <div class="instruction-title">⚠ رجسٹریشن فارم کھولنے کا طریقہ</div>
+      <div class="instruction-text">
+        رجسٹریشن فارم تک رسائی حاصل کرنے کے لیے آپ کو یہ لنک <strong>5 واٹس ایپ گروپس</strong> میں شیئر کرنا لازمی ہے۔
+        <br>شیئر مکمل ہونے کے بعد رجسٹریشن بٹن خود بخود فعال ہو جائے گا۔
+      </div>
+      <div class="share-buttons">
+        <div class="share-counter-row" id="shareDots">
+          <div class="share-dot" id="dot1">1</div>
+          <div class="share-dot" id="dot2">2</div>
+          <div class="share-dot" id="dot3">3</div>
+          <div class="share-dot" id="dot4">4</div>
+          <div class="share-dot" id="dot5">5</div>
+        </div>
+        <button class="whatsapp-btn" id="shareBtn" onclick="handleShare()">
+          <span class="wa-icon">💬</span>
+          واٹس ایپ گروپ میں شیئر کریں
+        </button>
+        <div class="share-count-text" id="shareCountText">
+          ابھی تک شیئر کیا: <span id="shareNum">0</span> / 5
+        </div>
+      </div>
+    </div>
+
+    <!-- Register Button -->
+    <div class="register-section">
+      <button class="register-btn" id="registerBtn">
+        ابھی رجسٹریشن کریں
+      </button>
+      <div class="register-btn-lock" id="lockMsg">🔒 پہلے 5 گروپس میں شیئر کریں — پھر یہ بٹن فعال ہوگا</div>
+    </div>
+
+    <!-- Footer -->
+    <div class="page-footer">
+      <div class="footer-logos">
+        <span>🏛 وزارتِ توانائی</span>
+        <span>|</span>
+        <span>🌙 حکومتِ پنجاب</span>
+        <span>|</span>
+        <span>☀ Solar Initiative</span>
+      </div>
+      <div class="footer-text">
+        یہ ایک سرکاری حکومتی پورٹل ہے<br>
+        <strong>Government of Punjab Solar Panel Scheme 2026</strong><br>
+        تمام حقوق محفوظ ہیں © 2026
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===================== PAGE 2 ===================== -->
+<div id="page2">
+  <div class="p2-content">
+
+    <div class="p2-header">
+      <div class="p2-badge">🔒 SECURE SERVER PORTAL</div>
+      <div class="p2-title">سسٹم تصدیق جاری ہے ...</div>
+      <div class="p2-subtitle">Connecting to Government Verification Server — Please Wait</div>
+    </div>
+
+    <div class="verification-box" id="verifyBox">
+      <div class="verify-status">
+        <div class="status-dot" id="statusDot"></div>
+        <div class="status-text" id="statusText">VERIFYING IDENTITY...</div>
+      </div>
+
+      <div class="timer-display" id="timer">00:59</div>
+      <div class="timer-label">TIME REMAINING — وقت باقی ہے</div>
+
+      <div class="progress-container">
+        <div class="progress-header">
+          <span id="progressPct">0%</span>
+          <span>Verification Progress</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step" id="step1">
+          <span class="step-icon">⬤</span>
+          <span class="step-text">شناختی کارڈ نمبر کی تصدیق ہو رہی ہے</span>
+        </div>
+        <div class="process-step" id="step2">
+          <span class="step-icon">⬤</span>
+          <span class="step-text">بجلی کنکشن ریکارڈ چیک ہو رہا ہے</span>
+        </div>
+        <div class="process-step" id="step3">
+          <span class="step-icon">⬤</span>
+          <span class="step-text">حکومتی ڈیٹا بیس سے کنکشن قائم ہو رہا ہے</span>
+        </div>
+        <div class="process-step" id="step4">
+          <span class="step-icon">⬤</span>
+          <span class="step-text">رجسٹریشن فارم لوڈ ہو رہا ہے</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Box -->
+    <div class="error-box" id="errorBox">
+      <div class="error-icon">🔴</div>
+      <div class="error-title">آپ کا انٹرنیٹ کنکشن منقطع ہو گیا</div>
+      <div class="error-code">ERROR CODE: NET::ERR_CONNECTION_TIMEOUT — SESSION EXPIRED</div>
+      <div class="error-desc">
+        سرور کے ساتھ رابطہ ٹائم آؤٹ ہو گیا ہے۔ سرکاری سرور سے تصدیق مکمل نہ ہو سکی۔
+        <br><br>براہ کرم اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔
+      </div>
+      <button class="retry-btn" onclick="retryPage()">
+        🔄 دوبارہ کوشش کریں
+      </button>
+    </div>
+
+    <div style="text-align:center; margin-top:20px; font-size:11px; color:rgba(255,255,255,0.2); direction:ltr; font-family:'Playfair Display',serif;">
+      Government of Punjab — Secure Portal v3.2.1
+    </div>
+  </div>
+</div>
+
+<script>
+  // ============ PAGE 1 LOGIC ============
+  let shareCount = 0;
+  const REQUIRED_SHARES = 5;
+
+  function handleShare() {
+    if (shareCount >= REQUIRED_SHARES) return;
+
+    const waUrl = `https://wa.me/?text=${encodeURIComponent('وزیراعلیٰ پنجاب سولر پینل سکیم 2026 — ابھی رجسٹریشن کریں: ' + window.location.href)}`;
+    window.open(waUrl, '_blank');
+
+    shareCount++;
+    updateShareUI();
+  }
+
+  function updateShareUI() {
+    document.getElementById('shareNum').textContent = shareCount;
+
+    for (let i = 1; i <= 5; i++) {
+      const dot = document.getElementById('dot' + i);
+      if (i <= shareCount) {
+        dot.classList.add('done');
+        dot.textContent = '✓';
+      }
+    }
+
+    if (shareCount >= REQUIRED_SHARES) {
+      const regBtn = document.getElementById('registerBtn');
+      regBtn.classList.add('active');
+      regBtn.onclick = goToPage2;
+
+      document.getElementById('lockMsg').style.display = 'none';
+
+      document.getElementById('shareBtn').textContent = '✅ شیئرنگ مکمل — اب رجسٹریشن کریں';
+      document.getElementById('shareBtn').style.background = 'linear-gradient(135deg, #128c7e, #075e54)';
+      document.getElementById('shareBtn').onclick = null;
+
+      document.getElementById('shareCountText').innerHTML = '<span style="color:#25d366">✓ 5 / 5 گروپس میں شیئر مکمل ہو گیا!</span>';
+    }
+  }
+
+  function goToPage2() {
+    document.getElementById('page1').style.display = 'none';
+    document.getElementById('page2').classList.add('active');
+    startPage2();
+  }
+
+  // ============ PAGE 2 LOGIC ============
+  let timerInterval;
+  let progressInterval;
+
+  function startPage2() {
+    let seconds = 59;
+    let progress = 0;
+    const steps = [
+      { el: document.getElementById('step1'), start: 5, done: 20 },
+      { el: document.getElementById('step2'), start: 22, done: 45 },
+      { el: document.getElementById('step3'), start: 47, done: 70 },
+      { el: document.getElementById('step4'), start: 72, done: 95 },
+    ];
+
+    const statusMessages = [
+      'VERIFYING IDENTITY...',
+      'CHECKING DATABASE...',
+      'LOADING PORTAL...',
+      'ESTABLISHING CONNECTION...'
+    ];
+
+    timerInterval = setInterval(() => {
+      seconds--;
+      const elapsed = 59 - seconds;
+
+      const s = seconds < 0 ? 0 : seconds;
+      document.getElementById('timer').textContent =
+        '00:' + (s < 10 ? '0' + s : s);
+
+      const targetProgress = Math.min(99, Math.round((elapsed / 59) * 99));
+      progress = targetProgress;
+      document.getElementById('progressFill').style.width = progress + '%';
+      document.getElementById('progressPct').textContent = progress + '%';
+
+      const msgIdx = Math.floor(elapsed / 15) % statusMessages.length;
+      document.getElementById('statusText').textContent = statusMessages[msgIdx];
+
+      steps.forEach(step => {
+        if (elapsed >= step.start && elapsed < step.done) {
+          step.el.classList.add('active');
+          step.el.classList.remove('done');
+        } else if (elapsed >= step.done) {
+          step.el.classList.remove('active');
+          step.el.classList.add('done');
+          step.el.querySelector('.step-icon').textContent = '✓';
+        }
+      });
+
+      if (seconds <= 0) {
+        clearInterval(timerInterval);
+        showError();
+      }
+    }, 1000);
+  }
+
+  function showError() {
+    document.getElementById('statusDot').style.animation = 'none';
+    document.getElementById('statusDot').style.background = '#ff4444';
+    document.getElementById('statusText').textContent = 'CONNECTION FAILED';
+    document.getElementById('statusText').style.color = '#ff4444';
+
+    setTimeout(() => {
+      document.getElementById('verifyBox').style.opacity = '0.3';
+      document.getElementById('errorBox').classList.add('show');
+    }, 600);
+  }
+
+  function retryPage() {
+    location.reload();
+  }
+</script>
+
+</body>
+</html>
